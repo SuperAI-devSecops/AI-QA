@@ -2,7 +2,6 @@
 
 An intelligent conversational agent that answers questions about the Tanakh (Hebrew Bible) using Retrieval-Augmented Generation (RAG) and OpenAI's GPT models. The system provides accurate, source-cited answers based exclusively on the provided PDF text.
 
-![System Architecture](architecture.png)
 
 ## 🌟 Features
 
@@ -51,8 +50,8 @@ An intelligent conversational agent that answers questions about the Tanakh (Heb
 
 1. **Clone the repository:**
 ```bash
-git clone <your-repo-url>
-cd tanakh-qa-agent
+git clone https://github.com/SuperAI-devSecops/AI-QA
+cd AI-QA
 ```
 
 2. **Create virtual environment:**
