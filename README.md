@@ -67,9 +67,8 @@ pip install -r requirements.txt
 
 4. **Configure environment:**
 ```bash
-cp .env.example .env
 # Edit .env and add your OpenAI API key:
-# OPENAI_API_KEY=sk-your-key-here
+OPENAI_API_KEY=sk-your-key-here
 ```
 
 5. **Add your PDF:**
